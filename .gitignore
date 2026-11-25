@@ -11,7 +11,6 @@ target/
 **/test_snapshots/
 
 # IDE / editor
-.vscode/
 .idea/
 *.iml
 *.swp
@@ -25,8 +24,6 @@ abi/
 .stellar/
 
 # Environment secrets
-.env
-.env.*
 !.env.example
 
 # cargo-mutants output
@@ -36,3 +33,5 @@ mutants.out.old/
 
 # spec-golden.sh temp files
 .tmp-spec-*
+config.bat
+node_modules
